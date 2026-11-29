@@ -31,7 +31,14 @@
     "id": "week-05",
     "title": "Неделя 5",
     "dates": "22.11 – 28.11",
-    "status": "идёт",
+    "status": "готов",
     "report": "reports/week-05.md"
+  },
+  {
+    "id": "week-06",
+    "title": "Неделя 6",
+    "dates": "29.11 – 05.12",
+    "status": "идёт",
+    "report": "reports/week-06.md"
   }
 ]
