@@ -45,7 +45,14 @@
     "id": "week-07",
     "title": "Неделя 7",
     "dates": "06.12 – 12.12",
-    "status": "идёт",
+    "status": "готов",
     "report": "reports/week-07.md"
+  },
+  {
+    "id": "week-08",
+    "title": "Неделя 8",
+    "dates": "13.12 – 19.12",
+    "status": "идёт",
+    "report": "reports/week-08.md"
   }
 ]
